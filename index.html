@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Image Metadata Remover</title>
+
+<!-- Link CSS -->
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<div class="container">
+    <h1>🧼 Image Metadata Remover</h1>
+    <p>Upload or drag an image to remove metadata</p>
+
+    <div class="drop-zone" id="dropZone">
+        Click or Drag Image Here
+    </div>
+
+    <input type="file" id="fileInput" hidden>
+
+    <div id="preview"></div>
+
+    <button onclick="cleanImage()">Download Clean Image</button>
+</div>
+
+<!-- Link JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
+
